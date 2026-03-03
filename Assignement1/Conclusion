@@ -1,0 +1,39 @@
+Summarize key findings:
+    In clustering(Kmeans):
+                Cluster 1:
+                    Smaller square footage (~1863)
+                    Lower average price (~420,920)
+                        Shows affordable houses.
+                Cluster 0:
+                    Medium square footage (~2976)
+                    Medium average price (~662,496)
+                        Shows mid-range houses.
+                Cluster 2:
+                    Larger square footage (~3711)
+                    Higher average price (~794,340)
+                        Represents premium or luxury houses.
+    In Regression(Decision Tree):
+                Mean Squared Error: 101,434,798
+                          R² Score: 0.9984
+                                 The R² score is 0.9984. This means the model explains 99.8 percent of the variation, in house prices.This shows the model's shows strong predictive performance.
+                                 The error is low compared to the house price scale. So the model predicts house prices accurately.
+                                 The R² score and low error both suggest the model is doing a job.     
+    In classification():
+        Confusion Matrix:
+            Very few misclassifications
+            Only 8 mistakes out of 200 samples
+        Metrics:    
+            Accuracy: 96%
+            Precision: 93%
+            Recall: 99%
+            The classification model does a job. It usually gets the houses right. Does not often miss the expensive houses. The model is really good at finding the houses, which is what we want. This means when it says a house is expensive we can trust that it is probably right. The classification model is good, at detecting houses.
+
+Real-world use cases:
+    This project is really useful for real estate businesses. It helps them make choices. The project can figure out how much a house is worth. It can also put homes into groups based on how much they cost. It can find patterns in the market that happen naturally.
+    Real estate agents can use the project to set prices that're fair. Banks can use it to decide how money they can lend safely. Websites that list properties can use it to suggest homes that fit a buyers budget. The project makes it easier for people to set prices and make decisions based on facts. This is especially helpful in the housing market today which is very competitive. The real estate businesses can use the project to make decisions, about house prices and other things.
+
+Mention limitations of the model:
+    Although the model does a job it has some downsides.It was trained on a set of data so it might not work well with real-life data.
+    Things like where a property is located how much people want it the state of the economy and the condition of the property itself are not. That can make it less accurate.The decision tree model can also get too focused on the training data if not handled carefully.
+    Also when we group properties, into clusters the number of groups we choose can be a bit random. Might not always match real market segments.
+
